@@ -1,0 +1,90 @@
+body {
+    background-color: rgb(62, 73, 87);
+}
+
+.name-header {
+    text-align: center;
+    background-color: rgb(106, 154, 180);
+    border-radius: 10px;
+}
+
+.page-header {
+    text-align: center;
+    background-color: rgb(144, 184, 206);
+    border-radius: 10px;
+}
+
+.home-link,
+.aboutme-link,
+.skills-link,
+.projects-link {
+    background-color: aliceblue;
+    padding: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.nav-links {
+    text-align: center;
+}
+
+.aboutme-header {
+    font-size: x-large;
+}
+
+.aboutme-paragraph {
+    font-size: large;
+}
+
+.aboutme-body {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.skills-header {
+    font-size: x-large;
+}
+
+.skills-paragraph {
+    font-size: large;
+}
+
+.skills-body {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.projects-body {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.projects-header {
+    font-size: x-large;
+}
+
+#link-to-fit-for-fitness {
+    border: solid 5px gray;
+    padding: 4px;
+    border-radius: 10px;
+    text-decoration: underline;
+    color: black;
+}
+
+#link-to-pawfect-pet-care {
+    border: solid 5px gray;
+    padding: 4px;
+    border-radius: 10px;
+    text-decoration: underline;
+    color: black;
+}
+
+@media (min-width: 720px) {}
+
+@media (min-width: 992px) {}
